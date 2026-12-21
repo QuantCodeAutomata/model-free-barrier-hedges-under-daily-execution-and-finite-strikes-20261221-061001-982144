@@ -1,0 +1,14 @@
+chain,n_cells,n_negative_upper,n_inversions,n_anomalies_with_linf_repair_le_cost,n_cells_linf_repair_over_cost,paper_negative,paper_inversions,paper_cells
+EEM,7130,3008,4568,0,5618,,,
+EFA,3341,857,1963,0,2399,,,
+EWZ,6093,3167,3512,0,4541,,,
+FXI,7893,2728,3825,0,5268,,,
+GDX,7532,3591,4001,0,5111,,,
+GLD,2868,2032,2696,0,2817,,,
+HYG,2967,234,1015,0,1398,,,
+KRE,3277,2137,2413,0,2908,,,
+SLV,10437,3027,4111,0,5783,,,
+TLT,4149,2078,3573,0,3981,,,
+XLF,8140,3509,4908,0,5927,,,
+XLU,399,239,328,0,366,,,
+pooled,64226,26607,36913,0,46117,96.0,133.0,30483.0

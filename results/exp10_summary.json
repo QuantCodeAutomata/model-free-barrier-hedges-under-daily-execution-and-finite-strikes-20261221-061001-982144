@@ -1,0 +1,45 @@
+{
+  "unit_step": 1,
+  "unit_step_paper": 1,
+  "pairs": [
+    [
+      0.9,
+      1.05
+    ],
+    [
+      0.92,
+      1.08
+    ],
+    [
+      0.95,
+      1.1
+    ]
+  ],
+  "n_cells": 64266,
+  "n_cells_with_unsolved_bound": 0,
+  "share_sharp_equals_conservative": 0.7404848598014502,
+  "share_case_I": 0.25951514019854977,
+  "share_case_II": 0.6419568667724769,
+  "share_case_III": 0.09852799302897333,
+  "case_I_gap_median": 0.014905906982918868,
+  "case_I_gap_p90": 0.29571509281537584,
+  "case_I_gap_max": 0.6666666666666696,
+  "case_I_share_sharp_zero": 0.977575248830795,
+  "z_star_above_top_strike_share": 0.5714713994483751,
+  "z_star_min": 0.9008042895442359,
+  "z_star_median": 1.0500060700371927,
+  "z_star_max": 1.3772819472616606,
+  "conservative_family_I": 56991,
+  "conservative_family_II": 20,
+  "conservative_family_III": 7255,
+  "lower_gap_median": 0.009803921568626372,
+  "lower_gap_p90": 0.10934458910115105,
+  "lower_coincident_share": 0.3589611925434911,
+  "min_gap_conservative_minus_sharp_upper": -1.097476276523679e-12,
+  "min_gap_sharp_minus_conservative_lower": -2.1424528817703958e-13,
+  "earliest_arm": {
+    "n_cells": 3294,
+    "share_sharp_equals_conservative": 0.7853673345476624,
+    "share_case_I": 0.21463266545233758
+  }
+}

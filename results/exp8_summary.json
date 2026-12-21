@@ -1,0 +1,35 @@
+{
+  "n_cells": 64266,
+  "n_units_cells_per_pair": {
+    "0.9": 21422,
+    "0.92": 21422,
+    "0.95": 21422
+  },
+  "pooled_share_A": 0.18389194908660877,
+  "paper_pooled_share_A": 0.729,
+  "by_chain_min": [
+    "HYG",
+    0.003370407819346141
+  ],
+  "by_chain_max": [
+    "GLD",
+    0.40446304044630405
+  ],
+  "early_period": "pricing years up to 2019",
+  "focus_chain": "SLV",
+  "focus_chain_share_of_early_cells": 0.15850970017636684,
+  "paper_early_late_share_A": [
+    0.242,
+    0.777
+  ],
+  "paper_gap_share": 0.293,
+  "paper_t1_change_share": 0.0027,
+  "paper_fail_shares": {
+    "lower": 0.609,
+    "upper": 0.574,
+    "between": 0.029,
+    "price": 0.0
+  },
+  "ci_level": 0.9,
+  "wild_boot": 2000
+}

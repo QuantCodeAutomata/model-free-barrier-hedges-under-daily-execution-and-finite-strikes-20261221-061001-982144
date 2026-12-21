@@ -1,0 +1,93 @@
+{
+  "n_episodes_total": 92530,
+  "n_development": 73357,
+  "n_heldout": 17994,
+  "n_heldout_upper": 9562,
+  "n_heldout_lower": 8432,
+  "n_touch_month_clusters": 30,
+  "top3_cluster_share": 0.1391019228631766,
+  "kish_effective_clusters": 28.139639634941872,
+  "n_episodes_by_chain": {
+    "EEM": 1447,
+    "EFA": 396,
+    "EWZ": 1878,
+    "FXI": 2672,
+    "GDX": 2419,
+    "GLD": 222,
+    "HYG": 74,
+    "KRE": 1647,
+    "SLV": 3437,
+    "TLT": 1234,
+    "XLF": 2182,
+    "XLU": 386
+  },
+  "median_vbar_shares": 25804385.277447477,
+  "drift_development_by_day": [
+    0.0,
+    0.00020128074579327688,
+    0.000532654817920221,
+    0.0006054868978586502,
+    0.0009350076799411894
+  ],
+  "drift_paper_magnitude_by_day": [
+    0.0,
+    0.0011,
+    0.0022,
+    0.0022,
+    0.0022
+  ],
+  "drift_development_upper": [
+    0.0,
+    0.0005588951778945159,
+    0.0008342010491043112,
+    0.0007452641301994932,
+    0.0011006528678441745
+  ],
+  "drift_development_lower": [
+    0.0,
+    -0.00016927000680877225,
+    0.0002159159455034929,
+    0.00045960214508001813,
+    0.0007626715069652257
+  ],
+  "penalty_per_etf": {
+    "0.001": {
+      "EEM": 1e-05,
+      "EFA": 1e-05,
+      "EWZ": 1e-05,
+      "FXI": 0.0001,
+      "GDX": 1e-05,
+      "GLD": 1e-05,
+      "HYG": 1e-05,
+      "KRE": 1e-07,
+      "SLV": 0.0001,
+      "TLT": 1e-05,
+      "XLF": 1e-05
+    },
+    "0.01": {
+      "EEM": 1e-06,
+      "EFA": 1e-05,
+      "EWZ": 1e-06,
+      "FXI": 0.0001,
+      "GDX": 1e-06,
+      "GLD": 1e-05,
+      "HYG": 1e-06,
+      "KRE": 1e-07,
+      "SLV": 1e-05,
+      "TLT": 1e-05,
+      "XLF": 1e-06
+    }
+  },
+  "max_abs_diff_imm_vs_hedge_shortfall": 4.118927421359331e-14,
+  "paper_expected": {
+    "es10_IMM_0.1%": 0.24,
+    "es10_IMM_1%": 0.256,
+    "es10_TWAP5_0.1%": 0.281,
+    "IMM-OPT_linear_0.1%": 0.0087,
+    "IMM-OPT_linear_1%": 0.0153,
+    "IMM-OPT_concave_1%": 0.0118,
+    "OPT-OPT-S_linear_1%": -0.037,
+    "OPT-OPT-S_concave_1%": -0.038
+  },
+  "index_futures_arm": "not reproducible: no index chains in the panel"
+}

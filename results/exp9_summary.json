@@ -1,0 +1,42 @@
+{
+  "step": 1,
+  "full": false,
+  "unit_fraction": 1.0,
+  "cells_computed": 64226,
+  "cells_skipped_listed_barrier": 40,
+  "runtime_seconds": 900.1674635410309,
+  "estimated_full_runtime_seconds": 900.1674635410309,
+  "solver": "scipy.optimize.linprog method=highs",
+  "lp_cap": 200,
+  "min_dominance_slack": {
+    "dom_raw": -2.0841298464802094e-08,
+    "dom_support": -1.3273620425025001e-08,
+    "dom_l1": -1.8799710232997313e-07,
+    "dom_linf": -3.905597623088397e-09
+  },
+  "lp_not_optimal": {
+    "status_raw": 0,
+    "status_cost": 0,
+    "status_support": 0,
+    "status_l1": 0,
+    "status_linf": 0
+  },
+  "paper": {
+    "raw_nested": 0.543,
+    "spearman": 0.864,
+    "agree": [
+      0.968,
+      0.97
+    ],
+    "bs": 0.861,
+    "cost": [
+      96,
+      133,
+      30483
+    ],
+    "consistency": [
+      42,
+      26253
+    ]
+  }
+}
