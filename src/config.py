@@ -36,6 +36,8 @@ MIN_ATM_VOLUME = 1  # minimum volume of the contracts defining ATM volatility (n
 
 # ---------------------------------------------------------------- exp_4 decomposition
 TAIL_DECILE = 0.10  # tail fraction in the decomposition (paper Sec. 5.3)
+DECOMP_BOUND_TOL = 1e-9  # shortfall equals lambda*max(0,d) when they differ by at most this (payoff units; not specified in the paper)
+DECOMP_MIN_TAU = 1e-9  # smallest tau_s (years) admitted in the trigger-day carry c_s = ln(F_s/S_c)/tau_s (not specified in the paper)
 
 # ---------------------------------------------------------------- exp_5 discretization nulls
 N_REPLICATES_RUN = 100  # simulated panels executed (paper: 500)
@@ -44,6 +46,13 @@ MERTON_INTENSITY = 1.0  # jumps per year (paper Sec. 5.3)
 MERTON_MEAN_JUMP = -0.05  # mean log-jump (paper Sec. 5.3)
 MERTON_JUMP_VOL = 0.08  # jump volatility (paper Sec. 5.3)
 RV_WINDOW = 60  # trading days of realized volatility before pricing day, W2 (paper Sec. 5.3)
+NULL_SEED = 20261222  # seed of the simulated panels (not specified in the paper)
+NULL_BLOCK = 100  # replicate panels simulated per block, bounds memory (not specified in the paper)
+NULL_QUANTILES = (0.025, 0.975)  # Monte Carlo range of the null used for the verdict (paper S11, E3: [2.5, 97.5]%)
+RESTRICTED_MIN_CLOSES = 10  # restricted population: units with at least this many closes in the window (paper S5.17)
+NULL_UNIT_STEP_RUN = 1  # take every n-th unit of a chain in the executed run (set after timing; paper: all units)
+NULL_UNIT_STEP_FULL = 1  # take every n-th unit of a chain with --full (paper: all units)
+NULL_REALISED_BOOT = 1000  # cluster-bootstrap replicates of the realised values (paper: 2000; executed value, see N_BOOT_RUN)
 
 # ---------------------------------------------------------------- exp_6 execution variants and costs
 TICK_COSTS = [0.0, 0.5, 1.0, 2.0]  # symmetric per-leg tick costs h (paper Sec. 5.4)
@@ -51,6 +60,10 @@ FEE_PER_CONTRACT = 15.0  # CNY per contract in the paper; here converted to USD-
 FEE_TICKS = 15.0  # fee expressed in ticks per leg (paper: CNY 15 with a CNY 1 tick on ETF options)
 DELTA_TIMING = 0.05  # threshold for ES10 shift under timing variants (paper Sec. 5.4)
 VENUE_QUANTILE = 0.75  # venue close-minus-settlement quantile charged per leg (paper Sec. 5.4)
+COST_LEGS = 2  # legs charged per hedge: lambda options at inception plus the forward leg at the touch (paper Sec. 5.4)
+P90_SHIFT_TARGET = 0.02  # shift of the pooled p90 whose break-even cost h is reported (paper S5.23: 0.02)
+EXEC_BOOT = 1000  # paired cluster-bootstrap replicates of the ES10 shifts (paper: 2000; executed value, see N_BOOT_RUN)
+DROPPED_BOOT = 2000  # wild cluster bootstrap replicates of the dropped-touch share (paper: not specified)
 
 # ---------------------------------------------------------------- exp_7 envelope
 # no parameters beyond the barrier grid

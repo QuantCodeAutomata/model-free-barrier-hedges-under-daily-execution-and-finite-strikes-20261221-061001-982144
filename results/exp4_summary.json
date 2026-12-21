@@ -1,0 +1,12 @@
+{
+  "n_cells": 212698,
+  "n_touched_closed": 93049,
+  "n_positive_gap": 40625,
+  "shortfall_equals_bound_share_positive_gap": 0.8727384615384616,
+  "shortfall_equals_bound_share_positive_gap_option_itm": 1.0,
+  "n_boot": 1000,
+  "index_groups_available": false,
+  "groups": [
+    "ETF"
+  ]
+}

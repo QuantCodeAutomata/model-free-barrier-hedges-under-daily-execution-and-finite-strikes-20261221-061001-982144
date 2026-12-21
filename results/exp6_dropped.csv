@@ -1,0 +1,2 @@
+n_kept,n_filled,n_filled_clusters,n_filled_expiry_day,share_filled_of_touched,kept_p90_premium,share_above_kept_p90,reference_share,reading_vs_reference,payoff_p90_kept,payoff_p90_pooled,payoff_es10_kept,payoff_es10_pooled
+93049,77,15,2,0.0008268367587999055,0.22198469537683854,0.14285714285714285,0.1,inconclusive,0.14973080965976482,0.14980203681275212,0.4171884204935246,0.41709103185895996

@@ -1,0 +1,29 @@
+{
+  "n_cells": 212698,
+  "n_usable_cells": 212096,
+  "n_benchmark_sample": 92530,
+  "n_boot": 1000,
+  "delta": 0.02,
+  "paper_values_chinese_data": {
+    "vol_ratio_median": 1.009,
+    "vol_ratio_share_above": 0.66,
+    "fallback_share": 0.013,
+    "own_diff": [
+      0.008,
+      -0.0156,
+      0.0321
+    ],
+    "equal_diff": [
+      -0.037,
+      -0.0581,
+      -0.0133
+    ],
+    "es10_model_free": 0.264,
+    "es10_smile_own": 0.272,
+    "es10_smile_equal": 0.227,
+    "gap_median": 0.0639,
+    "gap_removed": 0.115
+  },
+  "fallback_share_all_cells": 0.08843165359082679,
+  "etf_index_split": "not available: all twelve chains are ETF options"
+}

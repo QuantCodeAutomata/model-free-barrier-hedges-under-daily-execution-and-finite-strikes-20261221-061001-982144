@@ -1,0 +1,17 @@
+{
+  "n_cells": 212326,
+  "n_benchmark": 92469,
+  "n_boot": 1000,
+  "index_groups_available": false,
+  "gate_envelope_off_vs_baseline": {
+    "n_cells": 212326,
+    "max_abs_pi": 0.0,
+    "max_abs_lam": 0.0,
+    "max_abs_shortfall": 0.0,
+    "n_nan_mismatch": 0
+  },
+  "envelope_barrier_convention": {
+    "upper": "b*min(1, 1/x0)",
+    "lower": "b*max(1, 1/x0)"
+  }
+}

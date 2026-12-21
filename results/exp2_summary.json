@@ -1,0 +1,35 @@
+{
+  "n_cells": 212698,
+  "n_not_through_usable": 212096,
+  "n_benchmark_sample": 92530,
+  "n_boot": 1000,
+  "delta": 0.02,
+  "paper_values_chinese_data": {
+    "equal_heldout": [
+      -0.025,
+      -0.049,
+      0.002
+    ],
+    "own_heldout": [
+      0.037,
+      0.012,
+      0.065
+    ],
+    "gap_median": 0.074,
+    "gap_share": 0.144,
+    "mf_pnl": [
+      0.103,
+      0.185
+    ],
+    "own_pnl": [
+      0.052,
+      0.277
+    ],
+    "equal_pnl": [
+      0.125,
+      0.209
+    ]
+  },
+  "etf_index_split": "not available: all twelve chains are ETF options",
+  "median_atm_iv": 0.22011210933772946
+}

@@ -1,0 +1,34 @@
+{
+  "replicates": 500,
+  "replicates_paper": 500,
+  "full": true,
+  "unit_step": 1,
+  "units_simulated": 21422,
+  "units_total": 21422,
+  "unit_fraction": 1.0,
+  "benchmark_touched_episodes": 92530,
+  "chains": [
+    "GLD",
+    "TLT",
+    "EEM",
+    "XLF",
+    "EFA",
+    "SLV",
+    "HYG",
+    "GDX",
+    "FXI",
+    "XLU",
+    "EWZ",
+    "KRE"
+  ],
+  "units_restricted": 15198,
+  "merton_calibration_failures": 9,
+  "units_without_w2": 34,
+  "mean_diffusion_vol": {
+    "gbm_implied": 0.23260466921382175,
+    "merton_implied": 0.22007024426509134,
+    "gbm_w2": 0.23477963297075757
+  },
+  "runtime_seconds": 626.2482385635376,
+  "max_rss_mb": 830.79296875
+}
