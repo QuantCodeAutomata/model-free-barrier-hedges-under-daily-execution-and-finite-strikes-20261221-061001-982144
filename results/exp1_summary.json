@@ -1,0 +1,19 @@
+{
+  "n_cells": 212698,
+  "n_touched_closed": 93049,
+  "n_benchmark": 92530,
+  "n_dropped": 77,
+  "n_clusters": 129,
+  "bound_holds_share": 1.0,
+  "cheapest_of_three": {
+    "p50": 0.0,
+    "p75": 0.05208034687582195,
+    "p90": 0.20774164190068725,
+    "p95": 0.3945130533417347,
+    "payoff_p90": 0.13526974355594287,
+    "payoff_ES10": 0.3147371352714217,
+    "zero_share": 0.622489226106675,
+    "clean_crossing_share": 0.5634020784747821,
+    "overhedged_share": 0.05908714763189287
+  }
+}
