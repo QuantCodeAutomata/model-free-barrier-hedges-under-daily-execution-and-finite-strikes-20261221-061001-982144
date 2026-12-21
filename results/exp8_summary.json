@@ -1,23 +1,23 @@
 {
-  "n_cells": 64266,
+  "n_cells": 63219,
   "n_units_cells_per_pair": {
-    "0.9": 21422,
-    "0.92": 21422,
-    "0.95": 21422
+    "0.9": 21073,
+    "0.92": 21073,
+    "0.95": 21073
   },
-  "pooled_share_A": 0.18389194908660877,
+  "pooled_share_A": 0.5051645865958019,
   "paper_pooled_share_A": 0.729,
   "by_chain_min": [
     "HYG",
-    0.003370407819346141
+    0.005588428665351742
   ],
   "by_chain_max": [
-    "GLD",
-    0.40446304044630405
+    "GDX",
+    0.867595818815331
   ],
   "early_period": "pricing years up to 2019",
   "focus_chain": "SLV",
-  "focus_chain_share_of_early_cells": 0.15850970017636684,
+  "focus_chain_share_of_early_cells": 0.1579643093192333,
   "paper_early_late_share_A": [
     0.242,
     0.777

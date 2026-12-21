@@ -2,17 +2,17 @@
   "step": 1,
   "full": false,
   "unit_fraction": 1.0,
-  "cells_computed": 64226,
-  "cells_skipped_listed_barrier": 40,
-  "runtime_seconds": 900.1674635410309,
-  "estimated_full_runtime_seconds": 900.1674635410309,
+  "cells_computed": 63170,
+  "cells_skipped_listed_barrier": 49,
+  "runtime_seconds": 901.3358137607574,
+  "estimated_full_runtime_seconds": 901.3358137607574,
   "solver": "scipy.optimize.linprog method=highs",
   "lp_cap": 200,
   "min_dominance_slack": {
-    "dom_raw": -2.0841298464802094e-08,
-    "dom_support": -1.3273620425025001e-08,
-    "dom_l1": -1.8799710232997313e-07,
-    "dom_linf": -3.905597623088397e-09
+    "dom_raw": -7.294738679775037e-08,
+    "dom_support": -1.7169668353744783e-08,
+    "dom_l1": -1.5420027921209112e-08,
+    "dom_linf": -4.885350790573284e-09
   },
   "lp_not_optimal": {
     "status_raw": 0,

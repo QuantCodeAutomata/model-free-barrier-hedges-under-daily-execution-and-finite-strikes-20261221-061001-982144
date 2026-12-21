@@ -2,7 +2,7 @@
   "n_cells": 212698,
   "n_not_through_usable": 212096,
   "n_benchmark_sample": 92530,
-  "n_boot": 1000,
+  "n_boot": 2000,
   "delta": 0.02,
   "paper_values_chinese_data": {
     "equal_heldout": [

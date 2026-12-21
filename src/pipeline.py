@@ -39,7 +39,7 @@ def expiry_dates(bars: pd.DataFrame) -> list[pd.Timestamp]:
 
 def build_ticker_panel(ticker: str, use_cache: bool = True) -> tuple[list[Unit], dict]:
     """Screened units of one chain over the whole sample, with screen counts per expiry (cached in /tmp)."""
-    path = dl.CACHE_DIR / f"units_{ticker}_{config.SAMPLE_START}_{config.SAMPLE_END}_{config.PRICING_WINDOW_DAYS}.pkl"
+    path = dl.CACHE_DIR / f"units_{ticker}_{config.SAMPLE_START}_{config.SAMPLE_END}_{config.PRICING_WINDOW_DAYS}_{config.STRIKE_BAND}.pkl"
     if use_cache and path.exists():
         return pickle.loads(path.read_bytes())
     bars = load_bars(ticker)

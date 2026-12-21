@@ -3,10 +3,10 @@
   "replicates_paper": 500,
   "full": true,
   "unit_step": 1,
-  "units_simulated": 21422,
-  "units_total": 21422,
+  "units_simulated": 21073,
+  "units_total": 21073,
   "unit_fraction": 1.0,
-  "benchmark_touched_episodes": 92530,
+  "benchmark_touched_episodes": 90540,
   "chains": [
     "GLD",
     "TLT",
@@ -21,14 +21,14 @@
     "EWZ",
     "KRE"
   ],
-  "units_restricted": 15198,
+  "units_restricted": 14871,
   "merton_calibration_failures": 9,
-  "units_without_w2": 34,
+  "units_without_w2": 22,
   "mean_diffusion_vol": {
-    "gbm_implied": 0.23260466921382175,
-    "merton_implied": 0.22007024426509134,
-    "gbm_w2": 0.23477963297075757
+    "gbm_implied": 0.22908210448818178,
+    "merton_implied": 0.21648007643150224,
+    "gbm_w2": 0.23209984193943012
   },
-  "runtime_seconds": 626.2482385635376,
-  "max_rss_mb": 830.79296875
+  "runtime_seconds": 636.7138366699219,
+  "max_rss_mb": 815.0625
 }
