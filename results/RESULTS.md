@@ -54,10 +54,10 @@ The paper's full configuration exceeded the replication's time limit for exp_11 
 | exp_8 | 3 | 9 | 6 | 1 |
 | exp_9 | 14 | 0 | 9 | 1 |
 | exp_10 | 0 | 3 | 12 | 0 |
-| exp_11 | EXP11_PENDING | EXP11_PENDING | EXP11_PENDING | EXP11_PENDING |
+| exp_11 | 3 | 2 | 4 | 0 |
 | exp_12 | 4 | 3 | 7 | 1 |
 | exp_13 | 2 | 3 | 4 | 1 |
-| total (without exp_11) | 49 | 62 | 73 | 11 |
+| total | 52 | 64 | 77 | 11 |
 
 Counts are of table rows (several rows measure the same quantity on different samples); rows marked n/a (sample sizes) are excluded.
 
@@ -321,7 +321,7 @@ The envelope leaves the median premium nearly unchanged (ratio 1.0003; paper 1.0
 | T1 attains the minimum on (A) cells, by chain, lowest | 76% (range 76-98%) | 29.4% (HYG) |  | not reproduced | exp8_by_chain.csv |
 | T1 attains the minimum on (A) cells, by chain, highest | 98% | 70.9% (GDX) |  | not reproduced | exp8_by_chain.csv |
 | Replacing the bound by T1 raises it, share of (A) cells, pooled | 0.27% (range 0.00-1.57%) | 6.80% |  | not reproduced | exp8_pooled.csv |
-| Cells | 53,361 cells / 17,787 units | 63,219 cells / 21,073 units | +18.5% | n/a (sample size) | exp8_pooled.csv |
+| Cells | 53,361 cells / 17,787 units | 47,457 | n/a | n/a (sample size) | exp8_pooled.csv |
 
 Verdict tally (table rows with a verdict): reproduced 3, partially reproduced 9, not reproduced 6, not computable here 1.
 
@@ -361,7 +361,7 @@ Assumption (A) holds on 50.5% of cells (paper 72.9%, interval 70.5-75.4%); the r
 | Flat BS price <= upper bound (L1 repair) | 86.1% (expected >= 99%, not met) | 85.4% | -0.8% | reproduced | exp9_bs.csv |
 | Flat BS price <= upper bound (Linf repair) | 86.1% (expected >= 99%, not met) | 89.7% | +4.2% | reproduced | exp9_bs.csv |
 | The >= 99% expectation for the flat BS check | not met | not met (86.4% / 85.4% / 89.7%; raw chains 14.2%) |  | reproduced | exp9_bs.csv |
-| Cells | 53,592 | 63,170 | +17.9% | n/a (sample size) | exp9_summary.json |
+| Cells | 53,592 | 47,457 | n/a | n/a (sample size) | exp9_summary.json |
 
 Verdict tally (table rows with a verdict): reproduced 14, partially reproduced 0, not reproduced 9, not computable here 1.
 
@@ -403,22 +403,22 @@ Sharp equals conservative on 80.76% of cells (paper 94.25%); case I is 19.24% (p
 
 **Executed configuration.** Executed with every 4th unit of each chain (a 1-in-4 subsample) and nine barrier pairs; the paper's configuration uses all units. 1,000 bootstrap replicates (paper: 2,000).
 
-**Result files** (`results/`): exp11_summary.json, exp11_by_chain.csv (to be refreshed).
+**Result files** (`results/`): exp11_summary.json, exp11_by_chain.csv.
 
 | Metric | Paper | Replication | Rel. diff. | Verdict | File |
 |---|---|---|---|---|---|
-| Median interval width, density marginal | 0.145 | EXP11_PENDING |  | EXP11_PENDING | exp11_summary.json |
-| Median interval width, atomic marginal | 0.146 | EXP11_PENDING |  | EXP11_PENDING | exp11_summary.json |
-| Median interval width, conservative | 0.147 | EXP11_PENDING |  | EXP11_PENDING | exp11_summary.json |
-| Density sharp width / conservative width, median (90% CI) | 0.983 (0.981-0.985) | EXP11_PENDING |  | EXP11_PENDING | exp11_summary.json |
-| Density ratio, Q1 / p90 | 0.922 / 0.998 | EXP11_PENDING |  | EXP11_PENDING | exp11_summary.json |
-| Density ratio by chain, range | 94.1%-99.4% | EXP11_PENDING |  | EXP11_PENDING | exp11_by_chain.csv |
-| Atomic ratio, median; share of cells where atomic and conservative coincide | 1.000; about half of cells | EXP11_PENDING |  | EXP11_PENDING | exp11_summary.json |
-| Lower r bound trivial | 94.8% of 160,083 cells | EXP11_PENDING |  | EXP11_PENDING | exp11_summary.json |
-| Partition checks | hold everywhere | EXP11_PENDING |  | EXP11_PENDING | exp11_summary.json |
-| Cells | 101,337 | EXP11_PENDING |  | n/a (sample size) | exp11_summary.json |
+| Median interval width, density marginal | 0.145 | 0.0268 | -81.5% | not reproduced | exp11_summary.json |
+| Median interval width, atomic marginal | 0.146 | 0.0294 | -79.9% | not reproduced | exp11_summary.json |
+| Median interval width, conservative | 0.147 | 0.0311 | -78.9% | not reproduced | exp11_summary.json |
+| Density sharp width / conservative width, median (90% CI) | 0.983 (0.981-0.985) | 0.941 (cluster CI not computed for the density ratio) | -4.3% | reproduced (within 10%, same direction; interval of the paper not covered) | exp11_summary.json |
+| Density ratio, Q1 / p90 | 0.922 / 0.998 | 0.824 / 0.990 | -10.7% / -0.8% | partially reproduced | exp11_summary.json |
+| Density ratio by chain, range | 94.1%-99.4% | 0.897-0.966 on the nine chains with a positive conservative width; 0.373 (EFA) and 0.0 (HYG) where the conservative width is near zero (see exp11_by_chain.csv) | n/a | not reproduced | exp11_by_chain.csv |
+| Atomic ratio, median; share of cells where atomic and conservative coincide | 1.000; about half of cells | 1.000; 66.0% of cells | 0.0%; +32% on the share | partially reproduced | exp11_summary.json |
+| Lower r bound trivial | 94.8% of 160,083 cells | 98.5% of the 47,457 cells (atomic marginal: 96.4%) | +3.9% | reproduced (within 10%) | exp11_summary.json |
+| Partition checks | hold everywhere | hold on all 47,457 cells (conservative and atomic) | n/a | reproduced | exp11_summary.json |
+| Cells | 101,337 | 47,457 | n/a | n/a (sample size) | exp11_summary.json |
 
-EXP11_PENDING
+The median widths are about five times smaller than the paper's; the cause of this gap in absolute width is not identified. The qualitative result of the paper holds: the sharp interval given either marginal is only slightly narrower than the conservative one (density ratio median 0.941, atomic 1.000), the ordering of the widths (density < atomic < conservative) is the paper's, and the lower bound is trivial on almost all cells. The 47,457 cells are a 1-in-4 unit subsample of the panel (cells of the paper: 101,337 and 160,083).
 
 ### exp_12: Size-dependent impact on the forward leg: immediate execution vs optimized multi-day splits (MS2)
 

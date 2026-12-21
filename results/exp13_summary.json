@@ -1,35 +1,35 @@
 {
-  "cells_total": 2438,
+  "cells_total": 2434,
   "cells_paper": 1246,
   "cells_solved": 150,
   "subsample_cells": 30,
   "subsample_paper": 135,
-  "static_feasible_all_options_literal": 0.004922067268252666,
-  "static_feasible_otm_literal": 0.5414273995077933,
-  "median_repair_half_ticks": 0.49,
-  "median_margin_all_ticks": -7.000000000000392,
+  "static_feasible_all_options_literal": 0.002054231717337716,
+  "static_feasible_otm_literal": 0.3656532456861134,
+  "median_repair_half_ticks": 0.8256709412627159,
+  "median_margin_all_ticks": -9.499999999999588,
   "oos_violation": {
-    "n_cells": 2438,
-    "n_violated": 681,
-    "share": 0.2793273174733388
+    "n_cells": 2434,
+    "n_violated": 683,
+    "share": 0.280608052588332
   },
   "oos_violation_by_chain": {
-    "EEM": 0.23465703971119134,
-    "EFA": 0.2956521739130435,
-    "EWZ": 0.33043478260869563,
-    "FXI": 0.262987012987013,
-    "GDX": 0.2627986348122867,
-    "GLD": 0.37168141592920356,
-    "HYG": 0.2558139534883721,
-    "KRE": 0.16521739130434782,
-    "SLV": 0.3020304568527919,
-    "TLT": 0.3869047619047619,
-    "XLF": 0.24615384615384617,
+    "EEM": 0.22968197879858657,
+    "EFA": 0.2905982905982906,
+    "EWZ": 0.35443037974683544,
+    "FXI": 0.27044025157232704,
+    "GDX": 0.2753623188405797,
+    "GLD": 0.35454545454545455,
+    "HYG": 0.26436781609195403,
+    "KRE": 0.1724137931034483,
+    "SLV": 0.2994791666666667,
+    "TLT": 0.3860759493670886,
+    "XLF": 0.23652694610778444,
     "XLU": 0.07142857142857142
   },
   "band_median": [
     0.05627130041808983,
-    0.5451567608123856
+    0.5490806973184317
   ],
   "paper_expected": {
     "feasible": "1,240 of 1,246",
@@ -39,11 +39,11 @@
     "slopes": "1.23 / 1.27",
     "oos_violation": "55.3% (657 of 1,187)"
   },
-  "solver_failures_total": 86,
+  "solver_failures_total": 66,
   "solver_failures_above_upper_box_mf": 0,
-  "infeasible_band_records": 129,
+  "infeasible_band_records": 280,
   "records": 720,
-  "total_solver_seconds": 506.99438190460205,
+  "total_solver_seconds": 1214.138150691986,
   "full_run": false,
   "cells_run_config": {
     "paper": 1246,

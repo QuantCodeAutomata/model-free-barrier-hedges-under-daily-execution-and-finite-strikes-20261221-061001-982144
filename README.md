@@ -49,6 +49,6 @@ bash reproduce.sh                           # tests, panel and all experiments i
 
 `src/config.py` holds every parameter. Several experiments run a reduced configuration by default (bootstrap
 replicates, simulated panels, unit subsamples, number of uncertain-volatility cells); `--full` selects the paper's
-values where the experiment accepts it (`exp1_onetouch`, `exp2_benchmark`, `exp3_smile`, `exp4_anatomy`,
+values where the experiment accepts it (`exp2_benchmark`, `exp3_smile`, `exp4_anatomy`,
 `exp5_nulls`, `exp7_envelope`, `exp9_dnt_lp`, `exp10_conservatism`, `exp11_marginal`, `exp13_uvm`). Results (aggregate
 tables and a summary JSON per experiment) are written to `results/`; `results/RESULTS.md` compares them with the paper.
